@@ -1,0 +1,11 @@
+$ python -m src.cli to_quat --roll 10 --pitch 20 --yaw 30
+Quaternion (w, x, y, z):
+0.95154852 0.03813458 0.18930786 0.23929834
+
+$ python -m src.cli to_euler --quat 0.92541658 0.16317591 0.34602103 0.07547977
+Euler angles (degrees) roll pitch yaw:
+26.332657 37.635388 18.441317
+
+$ python -m pytest -q
+..                                                                       [100%]
+2 passed in 0.05s

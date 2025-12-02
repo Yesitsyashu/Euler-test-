@@ -1,0 +1,8 @@
+Repository: https://github.com/<Yesitsyashu>/<Euler-test->
+Commit: <latest-commit-hash>
+Date: $(date --iso-8601=seconds)
+Tests & CLI output: see examples/example_outputs.txt (included in repo)
+Notes:
+ - Euler <-> Quaternion conversion implemented in src/euler_quat.py
+ - CLI in src/cli.py (use python -m src.cli ...)
+ - pytest configured to ignore ROS pytest plugins via pytest.ini
